@@ -1,4 +1,3 @@
-python
 #!/usr/bin/env python3
 """
 LocalAI Code CLI — Pro Edition
